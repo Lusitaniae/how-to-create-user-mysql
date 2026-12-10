@@ -1,0 +1,5 @@
+# Extensionless URLs are served too and get indexed separately; send them to the canonical .html pages.
+/ansible      /ansible.html  301!
+/chef         /chef.html  301!
+/puppet       /puppet.html  301!
+/terraform    /terraform.html  301!
